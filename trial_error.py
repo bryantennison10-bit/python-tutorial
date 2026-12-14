@@ -2,6 +2,8 @@ a = 10
 
 b = int(input("Enter a number: "))
 
-c = a/b
-
-print(c)
+try:
+    c = a/b
+    print(c)
+except:
+    print("Error: Division by zero is not allowed.")
