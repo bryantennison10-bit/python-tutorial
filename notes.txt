@@ -1,0 +1,17 @@
+Data types in python :- 
+
+String - sentence , word , Character  
+Integer -  Whole number for example 1 2 3 4 5 
+Float - Decimal number 1.1 , 2.2 , 3.3 , 4.4 
+boolean - True or False value
+
+Objects :- 
+
+List
+Dictionary
+Set/Tuple
+
+STDIN and STDOUT 
+
+STDIN - Standard Input
+STDOUT - Standard Output
