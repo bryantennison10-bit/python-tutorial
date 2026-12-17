@@ -11,6 +11,28 @@ List
 Dictionary
 Set/Tuple
 
+\n - new line
+
+common python Modules
+
+os - operating system
+sys - system
+re - regular expression
+math - mathematical function
+random -random number generator
+datetime - date and time
+json -  javascript object notation
+
+Different File Modules \
+r -read
+w -write
+a -append
+r+ -read and write
+w+ -write and read
+rb -read binary
+wb - write binary
+ab- append binary
+
 STDIN and STDOUT 
 
 STDIN - Standard Input

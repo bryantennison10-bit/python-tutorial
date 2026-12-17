@@ -1,4 +1,10 @@
 import datetime
+from datetime import datetime
 
-current_time = datetime.datetime.now()
-print("Current date and time:", current_time)
+current_time = datetime.now()
+
+print(current_time)
+
+from math import sqrt
+
+print(sqrt(16))
